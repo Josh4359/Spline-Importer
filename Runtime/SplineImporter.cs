@@ -52,7 +52,7 @@ namespace FrameJosh.SplineImporter
 
                         float3x3 rotationMatrix = new float3x3(rotation);
 
-                        thisSpline.Add(new()
+                        thisSpline.Add(new BezierKnot()
                         {
                             Position = position * splineImporter.scale,
                             Rotation = rotation,
